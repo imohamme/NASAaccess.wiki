@@ -1,4 +1,5 @@
 Welcome to the NASAaccess wiki!
+
 Here are some instructions that might help in installing curl on Windows machines:
 
 1. Define %HOME% variable in your Environment Variables by picking any directory you want to be referenced as your HOME directory.
